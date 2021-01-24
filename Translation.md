@@ -10,6 +10,16 @@ Steps:
 5. Compile `mksplugin.mo` from `mksplugin.po` and place it in `LC_MESSAGES` directory;
 6. Now if your Cura locale is switched to your newly compiled locale the plugin must be translated.
 
+# Improve translation
+To make a new locale for MKS WiFi Plugin you will need:
+* Some linguist app (e.g. Poedit).
+
+Steps:
+1. Open `mksplugin.po` of the locale needed to be improved;
+2. Correct everything you need;
+3. Save `mksplugin.po`;
+4. Compile `mksplugin.mo` and place it in [plugin directory]/i18n/[locale directory]/LC_MESSAGES directory.
+
 # How to make changes in mksplugin.pot file?
 To make this you will need:
 * Installed gettext package.
