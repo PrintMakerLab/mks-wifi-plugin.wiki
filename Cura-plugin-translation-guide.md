@@ -19,4 +19,4 @@ This will automatically add your i18n directory to the list of directories where
 13. Execute `msgfmt <your translation name>.po -o LC_MESSAGES/<your translation name>.mo`;
 14. Now it should work just fine.
 
-You can figure out more by reading this: [MKS WiFi Plugin Translation guide](https://github.com/Jeredian/mks-wifi-plugin/wiki/Translation) and [This](https://www.labri.fr/perso/fleury/posts/programming/a-quick-gettext-tutorial.html).
+You can figure out more by reading this: [MKS WiFi Plugin Translation guide](https://github.com/Jeredian/mks-wifi-plugin/wiki/Manual-Translation) and [This](https://www.labri.fr/perso/fleury/posts/programming/a-quick-gettext-tutorial.html).
