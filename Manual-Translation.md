@@ -3,7 +3,7 @@ To make a new locale for MKS WiFi Plugin you will need:
 * Some linguist app (e.g. Poedit).
 
 Steps:
-1. Create new directory with locale name in `i18n` directory of the plugin (e.g. ru_RU);
+1. Create new directory with locale name in `i18n` directory of the plugin (e.g. ru_RU) (must be named as Cura ones);
 2. Open `mksplugin.pot` in linguist app and create a new translation file `mksplugin.po` in created locale directory;
 3. Translate everything you need in this translation;
 4. Create new directory named `LC_MESSAGES` in your locale directory;
