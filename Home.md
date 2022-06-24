@@ -1,3 +1,4 @@
 Welcome to the mks-wifi-plugin wiki!
 
-* [[Translation guide|Translation]]
+* [[Automatic translation guide|Automatic Translation]]
+* [[Manual translation guide|Manual Translation]]
