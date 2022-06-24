@@ -11,7 +11,7 @@ Steps:
 6. Now if your Cura locale is switched to your newly compiled locale the plugin must be translated.
 
 # Improve translation
-To make a new locale for MKS WiFi Plugin you will need:
+To improve existing locale for MKS WiFi Plugin you will need:
 * Some linguist app (e.g. Poedit).
 
 Steps:
